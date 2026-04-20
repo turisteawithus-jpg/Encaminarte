@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turistea: Metodología del Cadáver Exquisito Narrativo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Fuentes para replicar el estilo de los afiches -->
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        turistea: {
+                            teal: '#56A3B3',
+                            ochre: '#A9831C',
+                            salmon: '#F28C7D',
+                            dark: '#111111',
+                            paper: '#F4F1EA'
+                        }
+                    },
+                    fontFamily: {
+                        marker: ['Kalam', 'cursive'],
+                        mono: ['Space Mono', 'monospace'],
+                    },
+                    boxShadow: {
+                        'brutal': '6px 6px 0px 0px rgba(17, 17, 17, 1)',
+                        'brutal-sm': '4px 4px 0px 0px rgba(17, 17, 17, 1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F4F1EA;
+            color: #111111;
+        }
+        
+        /* Estilo para simular los recuadros dibujados a mano de los afiches */
+        .hand-drawn-border {
+            border: 4px solid #111;
+            border-radius: 2px 255px 3px 25px / 255px 5px 225px 3px;
+        }
+        
+        .hand-drawn-border-alt {
+            border: 4px solid #111;
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+        }
+
+        /* Títulos estilo afiche */
+        .title-box {
+            display: inline-block;
+            border: 5px solid white;
+            padding: 0.5rem 1rem;
+            color: white;
+            text-transform: uppercase;
+        }
+
+        .text-shadow-custom {
+            text-shadow: 2px 2px 0px #111;
+        }
+        
+        /* Ocultar barra de desplazamiento lateral */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F4F1EA; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #111; 
+        }
+    </style>
+</head>
+<body class="font-mono antialiased overflow-x-hidden">
+
+    <!-- HERO SECTION (Color Verde Azulado) -->
+    <header class="bg-turistea-teal border-b-8 border-turistea-dark relative py-16 px-6 lg:px-20 min-h-screen flex flex-col justify-center items-center text-center">
+        <!-- Logo Text simulado -->
+        <div class="mb-10 transform -rotate-2">
+            <div class="border-[6px] border-white p-4 inline-block shadow-brutal bg-turistea-teal">
+                <h1 class="font-marker font-bold text-4xl md:text-6xl text-white text-shadow-custom leading-tight">
+                    ENCAMINARTE<br>
+                    MÁS<br>
+                    CULTURA
+                </h1>
+            </div>
+        </div>
+
+        <div class="max-w-4xl bg-white hand-drawn-border shadow-brutal p-6 sm:p-8 md:p-12 transform rotate-1 mb-8 md:mb-12 mx-4">
+            <h3 class="font-marker font-bold text-2xl sm:text-3xl md:text-5xl mb-4 text-turistea-dark">
+                El Cadáver Exquisito Narrativo y la Olla Comunitaria
+            </h3>
+            <p class="text-base sm:text-lg md:text-xl font-mono leading-relaxed font-bold">
+                Una metodología de 4 a 5 horas diseñada para recopilar relatos de migración, cotidianidad y mitos de las personas mayores, transformándolos en tiempo real en una obra de arte colectiva y un archivo sonoro patrimonial.
+            </p>
+        </div>
+
+        <!-- BOTÓN CTA PARA EL EQUIPO -->
+        <a href="https://turisteawithus-jpg.github.io/1er-Ciculo-de-palabrra/" class="bg-turistea-salmon text-white font-marker text-xl sm:text-2xl md:text-3xl px-6 sm:px-8 py-3 sm:py-4 hand-drawn-border-alt shadow-brutal transform transition-all duration-300 hover:-translate-y-2 hover:scale-105 z-10 mb-12 text-center mx-4 flex items-center gap-2">
+            <span>👉</span> Equipo: Conoce tu Rol a Profundidad Aquí
+        </a>
+
+        <!-- Scroll down indicator -->
+        <div class="absolute bottom-4 md:bottom-8 animate-bounce hidden sm:block">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- FASE 0 & 1: PREPARACIÓN Y RECEPCIÓN (Color Mostaza) -->
+    <section class="bg-turistea-ochre py-16 sm:py-20 px-4 sm:px-6 lg:px-20 border-b-8 border-turistea-dark relative">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="mb-10 sm:mb-16">
+                <h2 class="font-marker font-bold text-4xl sm:text-5xl md:text-6xl text-white text-shadow-custom mb-4">
+                    FASE 0 & 1: La Raíz del Encuentro
+                </h2>
+                <div class="h-2 w-24 sm:w-32 bg-white hand-drawn-border"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+                
+                <!-- Fase 0 Card -->
+                <div class="bg-turistea-paper hand-drawn-border shadow-brutal p-6 sm:p-8 transform -rotate-1 hover:rotate-0 transition-transform">
+                    <h3 class="font-marker font-bold text-2xl sm:text-3xl mb-4 text-turistea-dark">Fase 0: Preparación Técnica</h3>
+                    <p class="mb-4 text-base sm:text-lg">Antes de que lleguen los participantes, el terreno debe estar listo. La memoria no espera.</p>
+                    <ul class="space-y-3 font-bold text-sm md:text-base">
+                        <li class="flex items-start">
+                            <span class="mr-2">▶</span>
+                            <span><strong>Sonido y Grabación:</strong> El equipo aliado de sonidistas (djsaytec, epoxy) verifica la grabadora de 6 canales, el mixer y los micrófonos de solapa/mano. Todo debe estar probado "en frío" para no invadir el espacio después.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2">▶</span>
+                            <span><strong>El Lienzo:</strong> El ilustrador prepara su espacio visible para todos.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Fase 1 Card -->
+                <div class="bg-turistea-paper hand-drawn-border-alt shadow-brutal p-8 transform rotate-1 hover:rotate-0 transition-transform">
+                    <h3 class="font-marker font-bold text-3xl mb-4 text-turistea-dark">Fase 1: El Fogón y la Recepción</h3>
+                    <p class="mb-4 text-lg">Apertura del espacio desde el alimento. Duración: 45 - 60 minutos.</p>
+                    <ul class="space-y-3 font-bold text-sm md:text-base">
+                        <li class="flex items-start">
+                            <span class="mr-2">▶</span>
+                            <span><strong>Dinámica Rompehielo:</strong> Las personas llegan, entregan sus alimentos para la Olla Comunitaria y se sientan en las mesas con cuchillos disponibles para ayudar a picar a la cocinera y su ayudante.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2">▶</span>
+                            <span><strong>Captación:</strong> El equipo audiovisual comienza a grabar "planos detalle" (manos arrugadas picando vegetales, el fuego) fundamentales para la narrativa en redes.</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FASE 2: EL CLAQUETAZO (Color Salmón) -->
+    <section class="bg-turistea-salmon py-16 sm:py-20 px-4 sm:px-6 lg:px-20 border-b-8 border-turistea-dark">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 sm:gap-12">
+            
+            <div class="w-full md:w-1/2">
+                <h2 class="font-marker font-bold text-4xl sm:text-5xl md:text-6xl text-white text-shadow-custom mb-6">
+                    FASE 2: El Claquetazo
+                </h2>
+                <div class="bg-white hand-drawn-border shadow-brutal p-6 sm:p-8 text-base sm:text-lg font-bold">
+                    <p class="mb-4">Una vez los alimentos están en la olla, se organiza el círculo alrededor del lienzo. Aquí inicia el ritual de la palabra. (Aprox. 30 min).</p>
+                    
+                    <h4 class="font-marker text-xl sm:text-2xl text-turistea-salmon mt-6 mb-2">La Mística del Inicio</h4>
+                    <p class="text-sm md:text-base mb-4">Los dos moderadores dan la bienvenida, explican qué es Turistea, la cartografía y cómo estas voces inspirarán bullerengue, electrónica, animación y murales. Se presenta al ilustrador.</p>
+                    
+                    <h4 class="font-marker text-xl sm:text-2xl text-turistea-salmon mt-6 mb-2">Sincronización y Minutaje</h4>
+                    <p class="text-sm md:text-base">Se hace un <strong>conteo regresivo comunitario</strong> y suena la claqueta. Esto sincroniza audio y video. Inmediatamente, la persona encargada de la sistematización (script) inicia su bitácora: anotando el minuto exacto, el nombre de quien habla y calificando (1 al 10) la emotividad y riqueza del relato.</p>
+                </div>
+            </div>
+
+            <!-- Ilustration Placeholder (Claqueta) -->
+            <div class="w-full md:w-1/2 flex justify-center mt-6 md:mt-0">
+                <svg viewBox="0 0 200 200" class="w-56 h-56 sm:w-64 sm:h-64 md:w-80 md:h-80 drop-shadow-2xl transform rotate-3">
+                    <!-- Estilo linotipo -->
+                    <rect x="20" y="60" width="160" height="110" fill="#111" rx="5"/>
+                    <path d="M20 60 L180 30 L190 50 L30 80 Z" fill="#111"/>
+                    <line x1="40" y1="56" x2="50" y2="35" stroke="white" stroke-width="5"/>
+                    <line x1="80" y1="48" x2="90" y2="28" stroke="white" stroke-width="5"/>
+                    <line x1="120" y1="40" x2="130" y2="20" stroke="white" stroke-width="5"/>
+                    
+                    <text x="100" y="110" fill="white" font-family="Kalam" font-size="24" font-weight="bold" text-anchor="middle">TURISTEA</text>
+                    <text x="100" y="140" fill="white" font-family="Space Mono" font-size="14" text-anchor="middle">TOMA 1</text>
+                </svg>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FASE 3: EL CADÁVER EXQUISITO (Fondo claro para enfocar lectura) -->
+    <section class="bg-turistea-paper py-16 sm:py-20 px-4 sm:px-6 lg:px-20 border-b-8 border-turistea-dark relative pattern-bg">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="font-marker font-bold text-4xl sm:text-5xl md:text-7xl text-turistea-dark mb-4 mx-2">
+                    FASE 3: El Cadáver Exquisito Narrativo
+                </h2>
+                <p class="text-base sm:text-lg md:text-xl font-bold max-w-3xl mx-auto bg-turistea-teal text-white p-4 sm:p-6 hand-drawn-border shadow-brutal transform -rotate-1 mx-2">
+                    Duración: 2 a 2.5 horas. El círculo se divide en tres temáticas. Los moderadores lanzan preguntas, el micrófono rota (monitoreado por el equipo técnico) y el ilustrador dibuja en tiempo real.
+                </p>
+            </div>
+
+            <!-- Las 3 Temáticas -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Momento 1 -->
+                <div class="bg-white border-4 border-turistea-dark p-6 shadow-brutal flex flex-col h-full hover:-translate-y-2 transition-transform duration-300">
+                    <div class="bg-turistea-teal text-white font-marker text-3xl p-3 text-center mb-6 hand-drawn-border-alt transform rotate-2">
+                        Momento 1: Raíces
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Migración Interna</h4>
+                    <p class="text-sm mb-4 flex-grow"><strong>Dinámica:</strong> ¿De dónde venimos? ¿Cómo fue el viaje hasta llegar a Suba y al barrio? ¿Qué trajeron en sus maletas físicas y espirituales?</p>
+                    <div class="bg-gray-100 p-4 border-l-4 border-turistea-teal font-mono text-sm">
+                        <strong>El Ilustrador crea:</strong> Extremidades inferiores (pies, piernas, base). Ej: zapatos campesinos, raíces, agua del humedal, texturas de otras tierras.
+                    </div>
+                </div>
+
+                <!-- Momento 2 -->
+                <div class="bg-white border-4 border-turistea-dark p-6 shadow-brutal flex flex-col h-full hover:-translate-y-2 transition-transform duration-300">
+                    <div class="bg-turistea-ochre text-white font-marker text-3xl p-3 text-center mb-6 hand-drawn-border transform -rotate-2">
+                        Momento 2: Tronco
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Ritos y Cotidianidad</h4>
+                    <p class="text-sm mb-4 flex-grow"><strong>Dinámica:</strong> ¿Cómo se construyó el barrio? ¿Cuáles son las fiestas, los rezos, las costumbres del día a día, las recetas que curaban el alma?</p>
+                    <div class="bg-gray-100 p-4 border-l-4 border-turistea-ochre font-mono text-sm">
+                        <strong>El Ilustrador crea:</strong> Torso y manos. Ej: herramientas de trabajo, delantales, ruanas, texturas de oficios que forjaron el territorio.
+                    </div>
+                </div>
+
+                <!-- Momento 3 -->
+                <div class="bg-white border-4 border-turistea-dark p-6 shadow-brutal flex flex-col h-full hover:-translate-y-2 transition-transform duration-300">
+                    <div class="bg-turistea-salmon text-white font-marker text-3xl p-3 text-center mb-6 hand-drawn-border-alt transform rotate-1">
+                        Momento 3: Rostro
+                    </div>
+                    <h4 class="font-bold text-xl mb-2">Mitos y Leyendas</h4>
+                    <p class="text-sm mb-4 flex-grow"><strong>Dinámica:</strong> La magia del territorio. ¿Qué espantos aparecían cerca al humedal? ¿Qué historias de tesoros o seres fantásticos se contaban?</p>
+                    <div class="bg-gray-100 p-4 border-l-4 border-turistea-salmon font-mono text-sm">
+                        <strong>El Ilustrador crea:</strong> La cabeza y la corona (aura). Se otorga identidad al personaje, integrando elementos etéreos y mágicos a su rostro.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FASE 4: COSECHA Y ALIMENTO -->
+    <section class="bg-turistea-teal py-16 sm:py-20 px-4 sm:px-6 lg:px-20 border-b-8 border-turistea-dark">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-marker font-bold text-4xl sm:text-5xl md:text-6xl text-white text-shadow-custom mb-6 sm:mb-8">
+                FASE 4: La Cosecha y el Alimento
+            </h2>
+            
+            <div class="bg-white hand-drawn-border shadow-brutal p-6 sm:p-8 md:p-12 relative overflow-hidden text-left mx-2 sm:mx-0">
+                <!-- Decoración -->
+                <svg class="absolute opacity-10 -right-10 -top-10 sm:right-0 sm:top-0 w-48 h-48 sm:w-64 sm:h-64" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#111" stroke-width="5" stroke-dasharray="10 5"/>
+                </svg>
+
+                <p class="text-base sm:text-lg md:text-xl font-bold mb-6 relative z-10">
+                    Se devela la ilustración finalizada ante el grupo, mostrando cómo sus relatos individuales construyeron un personaje unificado que será la inspiración visual y literaria de las futuras obras (animación 3D, música, muralismo).
+                </p>
+                <p class="text-base sm:text-lg md:text-xl font-bold relative z-10 border-l-4 border-turistea-salmon pl-4">
+                    Posteriormente, se sirve la comida de la olla comunitaria, cerrando el evento de 4-5 horas alrededor del alimento que ayudaron a preparar al inicio de la jornada, consolidando la confianza para los talleres trimestrales formativos que vendrán.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER ESTILO AFICHE -->
+    <footer class="bg-turistea-dark text-white py-12 sm:py-16 px-4 sm:px-6 text-center">
+        <div class="max-w-2xl mx-auto flex flex-col items-center">
+            
+            <div class="bg-turistea-ochre hand-drawn-border p-3 sm:p-4 inline-block mb-8 transform -rotate-2">
+                <span class="font-marker text-2xl sm:text-3xl font-bold text-turistea-dark">
+                    Haz parte de la historia
+                </span>
+            </div>
+
+            <!-- Botón de recordatorio en el pie de página -->
+            <a href="https://turisteawithus-jpg.github.io/1er-Ciculo-de-palabrra/" class="bg-turistea-teal text-white font-marker text-lg sm:text-xl px-6 py-3 hand-drawn-border shadow-brutal-sm transform -rotate-1 hover:rotate-0 hover:-translate-y-1 transition-all duration-300 mb-10 flex items-center justify-center gap-2">
+                <span>📘</span> Ver Guía Interactiva de Roles
+            </a>
+
+            <div class="border-t border-gray-700 w-full pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs sm:text-sm font-mono text-gray-400">
+                <span>Proyecto Turistea © 2026</span>
+                <span>Localidad de Suba</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
